@@ -22,3 +22,17 @@ data/syzygy/giveaway/*.[gs]tb[wz]
 fuzz/corpus
 
 release-v*.txt
+
+data/
+models/
+outputs/
+chess_boards/
+*.pth
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.json
+__pycache__/
+*.pyc
+.cache/
